@@ -1,4 +1,4 @@
-## Semana del 2 de Abril
+## [Semana del 2 de Abril](https://github.com/ArellanoJM/grupo36-ing2019/tree/master/Entrega%201)
 * [Entrevista N°1](https://github.com/ArellanoJM/grupo36-ing2019/blob/master/Entrega%201/Entrevista%201%20-%2019-03-2019.doc)
 * [Entrevista N°2](https://github.com/ArellanoJM/grupo36-ing2019/blob/master/Entrega%201/Entrevista%202%20-%2026-03-2019.doc)
 * [Especificación de requisitos de software - SRS](https://github.com/ArellanoJM/grupo36-ing2019/blob/master/Entrega%201/SRS%20-%20Grupo_36.doc)
