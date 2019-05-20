@@ -1,7 +1,7 @@
 # Inicio
 ## Grupo 36 - Ingeniería de Software II 2019  
 Integrantes:  
-* Arellano, Juan Martín (arellano.jtm@gmail.com)
+* Arellano, Juan Martín (arellano.jtm@gmail.com) (**Scrum Master**)
 * Maddalena, Pablo (pablo_unlp@yahoo.com.ar)
 * Scaramutti, Pablo Martín (pabloscaramutti@gmail.com)
 ***
