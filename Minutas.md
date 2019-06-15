@@ -14,3 +14,8 @@
 ## Demo 1
 * 24/04: Se llevaron a cabo correcciones sobre la entrega N°2
 * 04/05: Se discutió el puntaje de las historias para la Demo N°1
+
+## Demo 2
+* 10/06: Desarrollo de búsqueda de propiedades y DTE
+* 11/06: Correcciones DTE
+* 12/06: Correcciones sobre búsqueda
